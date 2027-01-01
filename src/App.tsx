@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import { ArrowRight, Star } from 'lucide-react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import {
   CURRENCIES,
   GENERATED_MONOGRAM,
@@ -1143,6 +1144,7 @@ export default function App() {
       >
         {toast}
       </div>
+      <SpeedInsights />
     </div>
   );
 }
