@@ -1,0 +1,6 @@
+{
+  "name": "Serbil Studio",
+  "description": "Minimalist clinical skincare storefront featuring barrier-first formulations, an interactive daily routine builder, active ingredient glossary, and multi-currency shopping bag.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

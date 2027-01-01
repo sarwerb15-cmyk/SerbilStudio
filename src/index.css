@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  /* Modern minimalist luxury type pairing: Tenor Sans display + Manrope body + IBM Plex Mono */
+  --font-serif: "Tenor Sans", "Manrope", system-ui, sans-serif;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Luxury minimalist palette inspired by uploaded reference identity */
+  --color-canvas: #f4f2ee;
+  --color-stone: #dad7d1;
+  --color-stone-soft: #eae7e1;
+  --color-surface: #faf9f6;
+  --color-obsidian: #141414;
+  --color-ink: #171715;
+  --color-ink-soft: #4e4d49;
+  --color-ink-muted: #6c6a64;
+  --color-gold: #b9975b;
+  --color-gold-light: #d6b87a;
+  --color-gold-dark: #8c6e3b;
+  --color-hairline: rgba(23, 23, 21, 0.12);
+}
+
+@layer base {
+  html {
+    background-color: #f4f2ee;
+    color: #171715;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  button,
+  a,
+  input,
+  select {
+    font-family: inherit;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible {
+    outline: 2px solid #b9975b;
+    outline-offset: 2px;
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: serbil-marquee 36s linear infinite;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes serbil-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
